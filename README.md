@@ -84,8 +84,8 @@ I am a **Front-End Developer and UI/UX Specialist** with over 10 years of experi
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=edpadua&show_icons=true&theme=outrun&include_all_commits=true&count_private=true" alt="Eduardo's GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=edpadua&layout=compact&langs_count=8&theme=outrun" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=edpadua&show_icons=true&theme=outrun&include_all_commits=true&count_private=true" alt="Eduardo's GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edpadua&layout=compact&langs_count=8&theme=outrun" alt="Top Languages"/>
 </div>
 
 ---
