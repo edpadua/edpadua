@@ -1,56 +1,51 @@
-### Hi there 👋
+<div align="center">
+
+# Hi there, I'm Eduardo! 👋
+### Front-End Developer & UI/UX Specialist | WordPress & Full-Stack
+
+🇧🇷 Based in Brazil (LATAM) • 🌍 Open to Remote Opportunities Worldwide
+
+<p>
+  <a href="https://www.linkedin.com/in/edupadua/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://portfolio-three-tau-9gpm7g3tkf.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/DEV_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Dev Portfolio">
+  </a>
+  <a href="https://flammadesign.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/FLAMMA_DESIGN-F15521?style=for-the-badge&logo=safari&logoColor=white" alt="Flamma Design Studio">
+  </a>
+  <a href="https://www.behance.net/edpaduaweb" target="_blank">
+    <img src="https://img.shields.io/badge/-Behance-0057FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance">
+  </a>
+  <a href="mailto:ed.padua@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://cursos.alura.com.br/vitrinedev/ed-padua" target="_blank">
+    <img src="https://img.shields.io/badge/Vitrine.Dev-07283F?style=for-the-badge&logo=alura&logoColor=white" alt="Vitrine.Dev">
+  </a>
+</p>
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+I am a **Front-End Developer and UI/UX Specialist** with over 10 years of experience building high-performance, accessible, and user-centered web applications. Founder of **[Flamma Design](https://flammadesign.com.br)**, I bridge the gap between clean visual design and scalable software engineering.
+
+- 🎓 **Education:** B.Sc. in Computer Science — *UNIFESP (ICT - São José dos Campos)* | Informatics Technician — *ETEP*
+- 🌐 **Languages:** Portuguese (Native), English (Advanced), French (Intermediate)
+- 🚀 **Current Focus:** Modern Front-End architectures (React, Next.js, TypeScript), UI/UX Engineering, and high-performance WordPress solutions.
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML shield">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS shield">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript shield">
-  <img src="https://img.shields.io/badge/TypeScript-0969da?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript shield">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React shield"/>
-  <img src="https://img.shields.io/badge/Java-A91E50?style=for-the-badge" alt="Java shield" />
-  <img src="https://img.shields.io/badge/PHP-C52E50?style=for-the-badge" alt="PHP shield" />
-  <img src="https://img.shields.io/badge/Wordpress-000000?style=for-the-badge" alt="Wordpress shield" />
- 
-  
-</div>
 
-<div align='center'>
-
-  <img height="250rem" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=edpadua&layout=compact&langs_count=16&theme=outrun"/>
-</div>
-
-I'm Eduardo, Web Developer ( Brazil / Latam ), currently focusing on the Front End area.
-
-Expertise in:
-
-✔️ Development of layout, templates, interfaces, wireframes and prototypes for websites, web/mobile solutions for User Experience ( UX ) and User Interface ( UI ), applications using mainly tools such as Figma and Adobe Creative Suite ( Photoshop and Illustrator ).
-
-✔️ Development of the front end of websites and web applications, using languages, tools and libraries such as HTML, JavaScript, CSS, ReactJS, Redux, React Query, Next.JS, JQuery, Bootstrap, Tailwind CSS, Styled Components, SASS.
-
-✔️ Development of REST APIs with NodeJS and Express library, MongoDB database.
-
-✔️ Development and maintenance of responsive websites using the Wordpress content management system ( CMS ), using themes that I build from scratch or premium themes such as DIVI and plugins such as Elementor.
-
-✔️ Backend development using languages such as Java, C#, some PHP, using SQL database and tools such as Hibernate, Springboot, Entity Framework.
-
-Always learning new tools and languages
-
-Bachelor in Computer Science graduated from ICT - UNIFESP SJC
-
-Informatic Technician - ETEP 
-
-Portuguese, English and French speaker 
-
-
-### Get in touch:
-<div>
-  <a href="https://www.linkedin.com/in/edupadua/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu perfil no LinkedIn"></a>
-  <a href="https://flammadesign.com.br" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-0A182E?style=for-the-badge" alt="Meu portfólio pessoal"></a>
-  <a href = "mailto:ed.padua@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href = "https://www.behance.net/edpaduaweb"><img src="https://img.shields.io/badge/-Behance-0057ff?style=for-the-badge&logo=behance&logoColor=white" target="_blank"></a>
-     <a href="https://cursos.alura.com.br/vitrinedev/ed-padua" target="_blank"><img src="https://img.shields.io/badge/vitrine.dev-07283F?style=for-the-badge" alt="Vitrine.Dev, meu portfólio na Alura"></a>
-   <a href="https://discord.com/channels/821791958744957028/894582617020715049" target="_blank"><img src="https://img.shields.io/badge/discord-blue?style=for-the-badge" alt="Discord"></a>
-  
-
-
-</div>
+#### **Front-End & UI/UX**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](
